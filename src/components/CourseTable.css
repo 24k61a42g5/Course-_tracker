@@ -1,0 +1,86 @@
+.table-container{
+background:#fff;
+padding:20px;
+border-radius:15px;
+box-shadow:0 2px 8px rgba(0,0,0,.08);
+margin-top:20px;
+}
+
+.table-header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:20px;
+}
+
+.add-btn{
+background:#5b5ce7;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:8px;
+cursor:pointer;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+th{
+background:#eef2ff;
+padding:12px;
+text-align:left;
+}
+
+td{
+padding:12px;
+border-bottom:1px solid #eee;
+}
+
+.progress{
+width:120px;
+height:10px;
+background:#ddd;
+border-radius:10px;
+overflow:hidden;
+margin-bottom:5px;
+}
+
+.progress-bar{
+height:100%;
+background:#5b5ce7;
+}
+
+.completed{
+background:#d4edda;
+color:green;
+padding:5px 10px;
+border-radius:20px;
+}
+
+.ongoing{
+background:#fff3cd;
+color:#856404;
+padding:5px 10px;
+border-radius:20px;
+}
+
+.edit{
+background:#2196f3;
+color:white;
+border:none;
+padding:7px 12px;
+border-radius:5px;
+margin-right:5px;
+cursor:pointer;
+}
+
+.delete{
+background:#f44336;
+color:white;
+border:none;
+padding:7px 12px;
+border-radius:5px;
+cursor:pointer;
+}
